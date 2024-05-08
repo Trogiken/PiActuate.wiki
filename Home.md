@@ -14,17 +14,17 @@ PiActuate operates by controlling a motor using the Raspberry Pi's GPIO pins and
 ## Components:
 The following part links are just examples of what I've used during this project.
 
-[Raspberry Pi:](https://www.raspberrypi.com/products/raspberry-pi-4-model-b) Acts as the central controller for the system.  
-[Motor/Actuator:](https://www.amazon.com/PROGRESSIVE-AUTOMATIONS-Actuator-Automation-PA-11-D30-12-33/dp/B00AAIHQTK) The physical device that PiActuate controls.  
-[Relays:](https://thepihut.com/products/raspberry-pi-relay-board) Two relays are used to switch the direction of the current flowing through the motor.  
+* [Raspberry Pi:](https://www.raspberrypi.com/products/raspberry-pi-4-model-b) Acts as the central controller for the system.  
+* [Motor/Actuator:](https://www.amazon.com/PROGRESSIVE-AUTOMATIONS-Actuator-Automation-PA-11-D30-12-33/dp/B00AAIHQTK) The physical device that PiActuate controls.  
+* [Relays:](https://thepihut.com/products/raspberry-pi-relay-board) Two relays are used to switch the direction of the current flowing through the motor.  
 
 ## Operation:
-**GPIO Control:** PiActuate interfaces with the Raspberry Pi's GPIO pins to send signals to the relays.  
-**Relay Switching:** Depending on the desired direction of movement, PiActuate triggers the appropriate relay to switch the polarity of the current flowing through the motor.  
-**Motor Control:** Depending on the polarity, the motor rotates in the desired direction, allowing for precise control over the actuator's movement.  
-**Feedback:** PiActuate can receive feedback from sensors or switches to verify the actuator's position or trigger automated operations based on time of day conditions.  
+* **GPIO Control:** PiActuate interfaces with the Raspberry Pi's GPIO pins to send signals to the relays.  
+* **Relay Switching:** Depending on the desired direction of movement, PiActuate triggers the appropriate relay to switch the polarity of the current flowing through the motor.  
+* **Motor Control:** Depending on the polarity, the motor rotates in the desired direction, allowing for precise control over the actuator's movement.  
+* **Feedback:** PiActuate can receive feedback from sensors or switches to verify the actuator's position or trigger automated operations based on time of day conditions.  
 
 ## Benefits:
-**Precision Control:** By reversing the polarity of the current, PiActuate enables smooth and precise movement of the actuator.  
-**Versatility:** The system can be applied to various projects beyond securing hen house doors, thanks to its use of sensors.  
-**Ease of Use:** With a straightforward setup process and an intuitive user interface, PiActuate offers a user-friendly experience for configuring and controlling motors.  
+* **Precision Control:** By reversing the polarity of the current, PiActuate enables smooth and precise movement of the actuator.  
+* **Versatility:** The system can be applied to various projects beyond securing hen house doors, thanks to its use of sensors.  
+* **Ease of Use:** With a straightforward setup process and an intuitive user interface, PiActuate offers a user-friendly experience for configuring and controlling motors.  
