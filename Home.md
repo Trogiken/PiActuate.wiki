@@ -2,6 +2,7 @@
 Initially developed to serve the simple purpose of securing our hen house door. This project has evolved into one that can be applied anywhere a Raspberry Pi goes. With a simple configuration and setup, one is able utilize this program to drive a motor/actuator via a Raspberry Pi. Deploying with a easy to use UI and update system, there's a infinite amount of applications this program can serve.
 
 # What does PiActuate offer?
+* Django Framework
 * Automated operations using the day/night cycle
 * Physical button controls
 * Online configuration and controls
