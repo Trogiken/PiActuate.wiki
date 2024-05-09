@@ -10,15 +10,35 @@ After configuring the _webenv_ file and running setup_script.sh with sudo, 4 ser
 * Root access
 
 # Installation
-1. Clone the repository in its entirety into a folder within a folder. _"/home/projects/PiActuate_Storage/PiActuate"_  
-The reason for this organization is because a sock file will be created in the directory above PiActuate.
-2. Open a CLI in the PiActuate directory.
-3. Configure the [webenv](#webEnv-guide) file.
-4. In the CLI run `sudo chmod +x ./setup_script.sh && sudo ./setup_script.sh`
+**The running of setup_script.sh will close any port it doesn't explicitly specify. Review the script and add ports that you need open before running**
 
-x. Give perms to x folders after setupscript running
+1. Clone the repository in its entirety into a folder within a folder _"/home/projects/PiActuate_Storage/PiActuate"_  
+The reason for this organization is because a sock file will be created in the directory above PiActuate
+2. Open a CLI in the PiActuate directory
+3. Configure the [webenv](#webEnv-guide) file
+4. In the CLI run `sudo chmod +x ./setup_script.sh && sudo ./setup_script.sh` **This will restart your system**
+5. For updates to work properly run `sudo chmod a+w PATH` on the following. Modify the paths so they match your system.
+* .../PiActuate
+* .../PiActuate/pythonenv/lib/pythonX.X/site-packages/pyupgrader
+* .../PiActuate/pythonenv/lib/pythonX.X/site-packages/pyupgrader/utilities
+
+That's it! Nginx, Gunicorn, Uvicorn, and Daphne should all be set up and start on boot. You can now enter the IP address of the device running the web server and access the site for configuration.
+
+Username: "admin"  
+Password: "doorcontrol123"  
+
+It is recommended that you change this default user and password. You can do this by logging in on a desktop.  
+1. Move your cursor over the sidebar, and click AdminUI at the top. 
+2. Go to Users > admin
+3. Under password click on the _"this form"_ link, change the password
+4. Change the username, save at the bottom
 
 # WebEnv Guide
-| Environment Var | Explanation                               |
-|-----------------|-------------------------------------------|
-| USER            | The user the services will run under      |
+Required fields are marked with "*"
+| Environment Var | Explanation                               | Example
+|-----------------|-------------------------------------------|-------------------------------------------|
+| USER*           | The user the services will run under      | USER="rpi-user"                           |
+| SERVER_NAME*    | IPv4 address or Domain used for gateway   | SERVER_NAME="192.168.1.10"                |
+| SECRET_KEY      | Used for Cryptographic signing. _Random one will be used if none is given_ | SECRET_KEY="not-secure-key-)*j23891A0239("  |
+| IS_DEVELOPMENT  | Determines if Django runs in debug mode   | IS_DEVELOPMENT="False"                    |
+| ALLOWED_HOSTS   | Valid host names Django can serve. _Set to wildcard if none given_         | ALLOWED_HOSTS="192.168.1.10,172.200.20.1,hostname.com" |
