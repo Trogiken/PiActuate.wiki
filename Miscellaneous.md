@@ -9,4 +9,4 @@ The engine has logging throughout its codebase. This is configured through the _
 If something isn't working quite right you may change handlers -> file -> level from INFO to DEBUG. This will show more detailed logs to make it easier to troubleshoot.
 
 # Reporting Issues
-Go to the issues tab on github or start a discussion to find help with a specific problem you might be having.
+Go to the issues tab on github or start a discussion to get help with a specific problem you might be having.
