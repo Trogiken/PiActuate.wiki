@@ -44,18 +44,19 @@ Required fields are marked with "*"
 | ALLOWED_HOSTS   | Valid host names Django can serve. _Set to wildcard if none given_         | ALLOWED_HOSTS="192.168.1.10,172.200.20.1,hostname.com" |
 
 # System Config Guide
+The pin numbers are relative to the selected board mode
 | Variable        | Purpose                                   |
 |-----------------|-------------------------------------------|
 | board_mode      | BCM or BOARD layout                       |
-| off_state   | Power setting of relay **off** state      |
+| off_state       | Power setting of relay **off** state      |
 | relay1          | Extending Motion                          |
 | relay2          | Retracting Motion                         |
 | switch1         | Extend Limit                              |
 | switch2         | Retract Limit                             |
 | switch3         | Path of door is blocked                   |
-| switch4         | Aux switch for `relay1`                   |
-| switch5         | Aux switch for `relay2`                   |
-| timezone   | Time zone of hardware                     |
-| longitude       | Longitudinal location of hardware         |
-| latitude        | Latitudinal location of hardware          |
-| travel_time | Allowed time for the door to be in motion |
+| switch4         | Physical switch for relay1                |
+| switch5         | Physical switch for relay2                |
+| timezone        | Time zone                                 |
+| longitude       | Longitudinal location                     |
+| latitude        | Latitudinal location                      |
+| travel_time     | Allowed time for the door to be in motion |
