@@ -33,6 +33,11 @@ It is recommended that you change this default user and password. You can do thi
 3. Under password click on the _"this form"_ link, change the password
 4. Change the username, save at the bottom
 
+# Configuration
+Before continuing any further, be sure to have an idea of how your physical hardware and circuits will look.  
+There will be predefined values made for the hardware listed on the home page. Reference the [System Config](#system-config-guide) Guide  
+for more information.
+
 # WebEnv Guide
 Required fields are marked with "*"
 | Environment Var | Explanation                               | Example
