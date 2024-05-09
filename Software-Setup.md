@@ -42,3 +42,20 @@ Required fields are marked with "*"
 | SECRET_KEY      | Used for Cryptographic signing. _Random one will be used if none is given_ | SECRET_KEY="not-secure-key-)*j23891A0239("  |
 | IS_DEVELOPMENT  | Determines if Django runs in debug mode   | IS_DEVELOPMENT="False"                    |
 | ALLOWED_HOSTS   | Valid host names Django can serve. _Set to wildcard if none given_         | ALLOWED_HOSTS="192.168.1.10,172.200.20.1,hostname.com" |
+
+# System Config Guide
+| Variable        | Purpose                                   |
+|-----------------|-------------------------------------------|
+| board_mode      | BCM or BOARD layout                       |
+| off_state   | Power setting of relay **off** state      |
+| relay1          | Extending Motion                          |
+| relay2          | Retracting Motion                         |
+| switch1         | Extend Limit                              |
+| switch2         | Retract Limit                             |
+| switch3         | Path of door is blocked                   |
+| switch4         | Aux switch for `relay1`                   |
+| switch5         | Aux switch for `relay2`                   |
+| timezone   | Time zone of hardware                     |
+| longitude       | Longitudinal location of hardware         |
+| latitude        | Latitudinal location of hardware          |
+| travel_time | Allowed time for the door to be in motion |
