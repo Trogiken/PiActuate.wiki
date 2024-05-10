@@ -1,6 +1,6 @@
 # Overview
 After configuring the _webenv_ file and running setup_script.sh with sudo, 4 servers will have been created. These will start at boot so no need to worry about reconfiguring anything.
-* **Nginx:** Web server that routes HTTP and WS (Websocket)) traffic.
+* **Nginx:** Web server that routes HTTP and WS (Websocket) traffic.
 * **Gunicorn** WSGI server handling HTTP requests.
 * **Daphne** ASGI server to handling websocket connections.
 * **Uvicorn** ASGI server that hosts the API for the engine.
