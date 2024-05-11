@@ -10,3 +10,10 @@ If something isn't working quite right you may change handlers -> file -> level 
 
 # Reporting Issues
 Go to the issues tab on github or start a discussion to get help with a specific problem you might be having.
+
+# Forking Information
+With a project like this, it's natural to tailor the experience to a specific application. The only modifications necessary to keep the update system working is to change the `PYUPGRADER_URL` variable in "/webui/controls/api_comms.py" to match your forks url path. See the [PyUpgrader](https://github.com/Trogiken/PyUpgrader/wiki/Getting-Started) getting started page for more information. When wanting to push a update:
+
+1. run `pyupgrader -p absolute\path\to\PiActuate -no_hidden -no_env -e absolute\path\to\PiActuate\webenv`
+2. Edit the config.yaml file .pyupgrader folder
+3. Push the commit to github
