@@ -50,18 +50,18 @@ Required fields are marked with "*"
 
 # System Config Guide
 The pin numbers are relative to the selected board mode
-| Variable        | Purpose                                   |
-|-----------------|-------------------------------------------|
+| Variable        | Purpose                                   | Explanation   |
+|-----------------|-------------------------------------------|---------------|
 | board_mode      | BCM or BOARD layout                       |
-| off_state       | Power setting of relay **off** state      |
+| off_state       | Power setting of relay **off** state      | Whether or not to send power to the relay to turn it off |
 | relay1          | Extending Motion                          |
 | relay2          | Retracting Motion                         |
-| switch1         | Extend Limit                              |
-| switch2         | Retract Limit                             |
-| switch3         | Path of door is blocked                   |
+| switch1         | Extend Limit                              | 
+| switch2         | Retract Limit                             | Stops and updates the doors known position during the retraction act |
+| switch3         | Path of door is blocked                   | If activated during an extension and _travel_time_ is exceeded, motor retracts |
 | switch4         | Physical switch for relay1                |
 | switch5         | Physical switch for relay2                |
 | timezone        | Time zone                                 |
 | longitude       | Longitudinal location                     |
 | latitude        | Latitudinal location                      |
-| travel_time     | Allowed time for the door to be in motion |
+| travel_time     | Allowed time for the door to be in motion | When a limit switch isn't activated in this time, motor is stopped |
