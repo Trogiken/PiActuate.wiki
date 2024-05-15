@@ -57,7 +57,7 @@ The pin numbers are relative to the selected board mode
 | relay1          | Extending Motion                          |
 | relay2          | Retracting Motion                         |
 | switch1         | Extend Limit                              | 
-| switch2         | Retract Limit                             | Stops and updates the doors known position during the retraction act |
+| switch2         | Retract Limit                             | Stops and updates the doors known position during the retraction action |
 | switch3         | Path of door is blocked                   | If activated during an extension and _travel_time_ is exceeded, motor retracts |
 | switch4         | Physical switch for relay1                |
 | switch5         | Physical switch for relay2                |
